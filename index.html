@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushman Panthri | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Ayushman Panthri</div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="hero-title">Ayushman Panthri</h1>
+                <p class="hero-subtitle">BCA Student | Beta Tester | Aspiring Developer</p>
+                <p class="hero-description">
+                    Passionate about technology and software development. Exploring the realms of 
+                    programming, IoT, and creating innovative solutions.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-placeholder">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="100" r="95" fill="#4F46E5" opacity="0.1"/>
+                        <text x="100" y="115" font-size="80" fill="#4F46E5" text-anchor="middle" font-weight="600">AP</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-main">
+                    <div class="about-text">
+                        <h3>Background</h3>
+                        <p>
+                            I'm Ayushman Panthri, a dedicated BCA student with a strong passion for technology and 
+                            software development. Born on November 19, 2005, I've embarked on an exciting journey to 
+                            master programming and create innovative solutions that make a difference.
+                        </p>
+                        <p>
+                            With proficiency in JavaScript, C, C++, and Arduino, I enjoy exploring both software and 
+                            hardware development. As a beta tester and aspiring developer, I'm constantly learning and 
+                            experimenting with new technologies to expand my skillset and stay current with industry trends.
+                        </p>
+                        <blockquote class="quote">
+                            "Success is not final, failure is not fatal: It is the courage to continue that counts."
+                        </blockquote>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="20">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="4">0</div>
+                            <div class="stat-label">Programming Languages</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">Hours of Coding</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="javascript">
+                    <div class="skill-icon">🟨</div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                    <p>ES6+, DOM, Async/Await</p>
+                </div>
+                <div class="skill-card" data-skill="c-programming">
+                    <div class="skill-icon">💻</div>
+                    <h3>C Programming</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                    <p>Data Structures, Algorithms</p>
+                </div>
+                <div class="skill-card" data-skill="cpp">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>C++</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                    <p>OOP, STL, Problem Solving</p>
+                </div>
+                <div class="skill-card" data-skill="arduino">
+                    <div class="skill-icon">🔌</div>
+                    <h3>Arduino</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="70"></div>
+                    </div>
+                    <p>IoT, Sensors, Embedded Systems</p>
+                </div>
+                <div class="skill-card" data-skill="testing">
+                    <div class="skill-icon">🧪</div>
+                    <h3>Beta Testing</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <p>Bug Reports, QA, Feedback</p>
+                </div>
+                <div class="skill-card" data-skill="problem-solving">
+                    <div class="skill-icon">🧠</div>
+                    <h3>Problem Solving</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="82"></div>
+                    </div>
+                    <p>Logic, Algorithms, Debugging</p>
+                </div>
+            </div>
+            
+            <div class="tools-section">
+                <h3 class="tools-title">Tools & Technologies</h3>
+                <div class="tools-grid">
+                    <span class="tool-tag">VS Code</span>
+                    <span class="tool-tag">Git</span>
+                    <span class="tool-tag">GitHub</span>
+                    <span class="tool-tag">Node.js</span>
+                    <span class="tool-tag">Arduino IDE</span>
+                    <span class="tool-tag">GCC</span>
+                    <span class="tool-tag">Chrome DevTools</span>
+                    <span class="tool-tag">Linux</span>
+                    <span class="tool-tag">Windows</span>
+                    <span class="tool-tag">HTML/CSS</span>
+                    <span class="tool-tag">Postman</span>
+                    <span class="tool-tag">NPM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">💻</div>
+                    <h3>Web Applications</h3>
+                    <p>Built responsive web applications using JavaScript, HTML, and CSS with focus on user experience and performance.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>HTML/CSS</span>
+                        <span>Responsive</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🔌</div>
+                    <h3>Arduino Projects</h3>
+                    <p>Developed IoT solutions and embedded systems using Arduino, integrating various sensors and actuators.</p>
+                    <div class="project-tags">
+                        <span>Arduino</span>
+                        <span>IoT</span>
+                        <span>C/C++</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🧪</div>
+                    <h3>Beta Testing</h3>
+                    <p>Provided comprehensive testing feedback for multiple applications, identifying bugs and suggesting improvements.</p>
+                    <div class="project-tags">
+                        <span>QA</span>
+                        <span>Testing</span>
+                        <span>Documentation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">I'm always open to discussing new projects, opportunities, or collaborations. Feel free to reach out!</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:ayushmanpanthri@gmail.com">ayushmanpanthri@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🎂</div>
+                        <div class="contact-details">
+                            <h3>Date of Birth</h3>
+                            <span style="color: var(--text-secondary);">November 19, 2005</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🐙</div>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/AyushmanPanthri" target="_blank">github.com/AyushmanPanthri</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <a href="https://linkedin.com/in/ayushman-panthri" target="_blank">linkedin.com/in/ayushman-panthri</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" rows="5" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>Ayushman Panthri</h3>
+                    <p>BCA Student & Aspiring Developer</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="mailto:ayushmanpanthri@gmail.com" title="Email" aria-label="Email">📧</a>
+                    <a href="https://github.com/AyushmanPanthri" target="_blank" title="GitHub" aria-label="GitHub">🐙</a>
+                    <a href="https://linkedin.com/in/ayushman-panthri" target="_blank" title="LinkedIn" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ayushman Panthri. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
